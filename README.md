@@ -82,12 +82,7 @@ Integrated weather data with air quality data by building an **aggregated daily 
 ![Weather Data Integration](./images/weather-integration.png)
 
 ## Next Steps: Dashboard Creation
-Build a dashboard on top of the dataset for real-time monitoring of air quality and weather trends.
-
----
-
-## License
-This project is licensed under the MIT License - see the [LICENSE](./LICENSE) file for details.
+Build a dashboard on top of the dataset for real-time monitoring of air quality and weather trend
 
 ## Contributing
 Contributions are welcome! Please fork this repository and submit a pull request.
